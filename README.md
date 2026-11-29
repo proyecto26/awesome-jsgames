@@ -133,7 +133,7 @@
 - [Blitz Tactics](https://github.com/linrock/blitz-tactics) - fast-paced chess puzzles
 - [Untrusted —or— the Continuing Adventures of Dr. Eval](https://github.com/AlexNisnevich/untrusted) - Meta-JavaScript Adventure Game wherein you must edit and re-execute the very JavaScript running the game in your browser to save Dr. Eval from this dark and confusing reality
 - [Block Blast Training Platform](https://github.com/dffge552/block-blast) - 8×8 block puzzle with guaranteed solvable piece generation using 4 algorithms and geometric OCR for screenshot recognition.
-- [Pocketfair](https://github.com/hoanghoang290393/pocketfair) - 11 dependency-free single-file HTML5 games: two seeded daily puzzles (word ladder, number path) with spoiler-free share grids, kids games, arcade, a 240-question family trivia host and a hex four-in-a-row with alpha-beta AI. [Play](https://hoanghoang290393.github.io/pocketfair/)
+- [Pocketfair](https://github.com/hoanghoang290393/pocketfair) - 93 dependency-free single-file HTML5 games: seeded daily puzzles with spoiler-free share grids, sudoku, nonograms, solitaire, chess/checkers/reversi with AI, shooters, sports, racing and a no-ads kids section. [Play](https://hoanghoang290393.github.io/pocketfair/)
   
 ### Running
 - [Offline: O.E.C.T](https://js13kgames.com/entries/offline-oect) - They said organic-electric technology was the way of the future.
