@@ -166,6 +166,8 @@
 - [UNO](https://github.com/guilhermebkel/uno-game) - The famous UNO card game with online multiplayer support!
 - [MemoryGame.js](https://github.com/Lucas-C/MemoryGame.js) - A customizable memory game
 - [Developer portfolio](https://github.com/JSLegendDev/2d-portfolio-kaboom) - Developer portfolio as an interactive 2D game
+- [Zerod](https://zerod.guilherr.me) - Free online multiplayer UNO card game, remastered from the original UNO.
+- [Pebo](https://pebo.guilherr.me) - Free online 3D foosball for teams of 1, 2 or 4 players. Open a room, share the code and play in the browser.
 
 ---
 
