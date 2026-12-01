@@ -210,6 +210,7 @@
 - [IonPhaser](https://github.com/proyecto26/ion-phaser) - A web component to use Phaser Framework with Angular, React, Vue, etc 🎮
 - [Animatable](https://github.com/proyecto26/animatable-component) - Animate once, use Everywhere! 💫
 - [minivents](https://github.com/allouis/minivents) - Tiny eventing for javascript.
+- [rarity-trivia-scorer-js](https://github.com/sunrain113/rarity-trivia-scorer-js) - Zero-dependency rarity-tier trivia scorer and two-pass fuzzy typo normalizer (NFD + length-guarded Levenshtein).
 
 ### Graphics
 - [p5.js](https://github.com/processing/p5.js) - A client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing.
