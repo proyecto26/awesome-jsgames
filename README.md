@@ -245,6 +245,7 @@
 
 ### Utilities
 - [Tiled Parser for Phaser 3](https://ourcade.co/tools/phaser3-tiled-parser) - Generate code for loading tilemaps created with Tiled 🤓.
+- [LGUI](https://github.com/LumioGames/LGUI) - Browser-first TypeScript game UI framework with visual editor, headless/browser test runner, and Unity export (source-available).
 
 ### Editors
 - [Tiled Map Editor](https://github.com/bjorn/tiled) - A flexible level editor.
