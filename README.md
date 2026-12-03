@@ -92,6 +92,7 @@
 - [Quest of Tod](https://js13kgames.com/entries/quest-of-tod) - A speed running adventure game, where you stuck inside unknown place controlled by strange machine. Can you find all the keys and codes to unlock the exit before the time runs out?.
 
 ### Arcade
+- [Aviator Crash Simulator](https://aristo43wr-svg.github.io/aviator-crash-simulator/) - A crash-game simulator: the multiplier rises, cash out before it crashes. Fictional credits, no network, no dependencies.
 - [Racer](https://js13kgames.com/entries/racer) - Start from the back of the pack, finish 1st to go to the next race!
 - [Everyone's Sky](https://js13kgames.com/entries/everyones-sky) - Make allies by completing missions, study other planets, stars, defend yourself against planetary defenses and pirate groups, or makes enemies by attacking them, ignoring their communications and destroying their facilities.
 - [Evil glitch](https://js13kgames.com/entries/evil-glitch) - Strange glitches appear in your dimension, could you stop them to assimilate your world?
