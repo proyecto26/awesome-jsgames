@@ -239,6 +239,7 @@
 - [TinyPNG](https://tinypng.com) - Compress PNG images while preserving transparency.
 - [Arcade Font Writer](http://arcade.photonstorm.com) - Create your own text using hundreds of fonts from classic Arcade games.
 - [ShoeBox](https://renderhjs.net/shoebox) - A free Adobe Air based app for Windows and Mac OSX with game and ui related tools.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - Free CC0 GLB 3D models in 38 categories, no login required, with a JSON catalog.
 
 ### Real-Time
 - [Snapshot Interpolation](https://github.com/geckosio/snapshot-interpolation) - A Snapshot Interpolation library for Real-Time Multiplayer Games.
