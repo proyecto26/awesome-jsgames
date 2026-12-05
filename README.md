@@ -189,6 +189,7 @@
   - [Babylonjs](https://github.com/BabylonJS/Babylon.js) - A powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
   - [PlayCanvas](https://github.com/playcanvas/engine) - Fast and lightweight WebGL game engine.
   - [three.js](https://github.com/mrdoob/three.js) - JavaScript 3D library.
+  - [ThreeNative](https://github.com/ThreeNativeHQ/threenative-engine) - Three.js and TypeScript game framework built for AI coding agents, with starter kits, MCP servers and playtests.
   
 ### Math
 - [CindyJS](https://github.com/CindyJS/CindyJS) - A JavaScript framework for interactive (mathematical) content.
