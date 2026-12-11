@@ -254,6 +254,7 @@
 - [Sleditor](https://sleditor.com/) - A web-based editor for creating and testing high-performance graphics and audio scripts in a web browser.
 
 ### Generators
+- [SpriteSheetMaker](https://spritesheetmaker.io/sprite-sheet-splitter?utm_source=github&utm_medium=outbound_pr&utm_campaign=active_hunt_202612) - Splits regular-grid sprite sheets into individual transparent PNG frames in the browser.
 - [Stitches](https://draeton.github.io/stitches) - An HTML5 sprite sheet generator.
 - [Audiosprite](https://github.com/tonistiigi/audiosprite) - A ffmpeg wrapper that will take in multiple audio files and combines them into a single file.
 
