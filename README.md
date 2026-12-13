@@ -349,6 +349,7 @@
 
 ### Security
 - [Jscrambler](https://jscrambler.com) - A JavaScript interpreter and parsing engine that creates an Abstract Syntax Tree representing your source code to make it extremely difficult to reverse engineer.
+- [secu.tools](https://secu.tools/tools/security-headers-checker) - Free HTTP security header, CSP, COOP/COEP (SharedArrayBuffer cross-origin isolation), and First-14 KiB HTML load checker for HTML5/WebGL browser games.
 
 ### Other Awesome Lists
 - [Magic Tools](https://github.com/ellisonleao/magictools) - A list of Game Development resources to make magic happen.
