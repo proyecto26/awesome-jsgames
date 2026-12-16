@@ -104,6 +104,7 @@
 - [Neon Snake Rush](https://github.com/zfryrgnci/NeonSnakeAPK-Mobile-Game-) - A high-octane hybrid-casual snake game wrapped in a native Android WebView.
 - [Quantum Ascent](https://github.com/zfryrgnci/QuantumAscentAPK-Mobile-Game-) - Gravity-defying procedural vertical platformer with fluid HTML5 physics.
 - [Glitch Duel](https://github.com/dersteppenwolf/glitch_duel) - May the glitch be with you.  Arcade web fighting game built with HTML, CSS, JavaScript, and Canvas, where players battle the CPU in best-of-3 rounds
+- [Browser Physics Smash Demo](https://github.com/yhlzluo/browser-physics-smash-demo) - Zero-dependency single-file HTML5 Canvas Silicone Pop It & Spiderweb Mirror Shatter playground with procedural Web Audio SFX ([live demo](https://yhlzluo.github.io/browser-physics-smash-demo/)).
 
 ### Educational
 - [Pixel Art Academy](https://github.com/Retronator/Pixel-Art-Academy) - An adventure game for learning to draw.
