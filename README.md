@@ -245,6 +245,7 @@
 
 ### Utilities
 - [Tiled Parser for Phaser 3](https://ourcade.co/tools/phaser3-tiled-parser) - Generate code for loading tilemaps created with Tiled 🤓.
+- [html5-game-fullscreen](https://github.com/ZHENGCHUANGPENG/html5-game-fullscreen) - Fullscreen and landscape lock for HTML5 game iframes, with a rotated-viewport CSS fallback for iOS Safari.
 
 ### Editors
 - [Tiled Map Editor](https://github.com/bjorn/tiled) - A flexible level editor.
