@@ -357,6 +357,7 @@
 - [jsGameWiki](https://github.com/DaRaFF/jsgamewiki) - A collection of good links for gaming with javascript.
 - [Games on GitHub](https://github.com/leereilly/games) - A list of popular/awesome videos games, add-ons, maps, etc. hosted on GitHub. Any genre. Any platform. Any engine.
 - [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) - Playable games whose code was mostly written by AI coding agents, most of them browser games made with JavaScript and Three.js.
+- [SameRound Multiplayer Rules Dataset](https://github.com/yingjieapple2026-tech/sameround-multiplayer-rules-dataset) - Open MIT JSON dataset and verification tracker for 30 browser daily challenges and live room games to play with friends.
 
 ## Contributors ✨
 Please do contribute! Issues and pull requests are welcome.
