@@ -334,6 +334,7 @@
 - [GamePix](https://company.gamepix.com) - Platform for developers and publishers with interesting blog posts.
 - [MarketJS](https://www.marketjs.com) - A B2B Platform for licensing HTML5 games. Buy HTML5 games, customize and deploy instantly to your server.
 - [itch.io](https://itch.io) - Distribution and game jam hosting platform for HTML5 games.
+- [Duomika](https://duomika.com) - 100% ad-free HTML5 game hosting, AI Game Jams, built-in Global Leaderboards, physical controller bridge, and Remote MCP publishing.
 - [CrazyGames](https://www.crazygames.com/t/html5) - New distribution platform for HTML5 games.
 - [Y8 Games](https://www.y8.com) - At Y8 Games, there are over 70,000 games and videos available to play online. We are leading in the latest Unity3D car and dress up games.
 
