@@ -229,6 +229,7 @@
 - [TinyMusic](https://github.com/kevincennis/TinyMusic) - A simple, lightweight music synth/sequencer in JavaScript using the Web Audio API.
 - [SoundBox](https://github.com/mbitsnbites/soundbox) - A tool for composing synthetic music, in your browser.
 - [Sonant-X](https://github.com/nicolas-van/sonant-x) - A very small JavaScript synthesizer library, suitable for small JavaScript demos or video games.
+- [satisfying-sfx](https://github.com/terror668/satisfying-sfx) - Zero-dependency TypeScript Web Audio synthesizer for tactile game and UI sound effects (pop, squish, click, peel, drip, bubble) with iOS unlock support.
 
 ### Visual Resources
 - [Poly](https://poly.google.com) - A website created by Google for users to browse, distribute, and download 3D objects.
