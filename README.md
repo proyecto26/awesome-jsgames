@@ -146,6 +146,7 @@
 ### Strategy
 - [Ancient Beast](https://github.com/FreezingMoon/AncientBeast) - Match based eSport where players battle themselves by materializing and controling a squad of carefully selected creatures, each having unique stats and abilities. Master your beasts!
 - [Elematter](https://js13kgames.com/entries/elematter) - Elematter is a tower defense game based on the four elements: Earth, Water, Air and Fire.
+- [Nano Poker](https://github.com/cumminsjames/nanoPoker) - Kuhn poker, a tiny game of betting and bluffing, against three bots, one of which plays the game-theory optimal strategy.
 
 ### Virtual Reality
 - [Back to Space](https://js13kgames.com/entries/back-to-space) - 40 Years ago we thought we had defeated them. But they are back! Now it's up to you!
