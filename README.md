@@ -245,6 +245,7 @@
 
 ### Utilities
 - [Tiled Parser for Phaser 3](https://ourcade.co/tools/phaser3-tiled-parser) - Generate code for loading tilemaps created with Tiled 🤓.
+- [@gamepadly/sdk](https://gamepadly.com/sdk) - Zero-dependency TypeScript controller & haptics SDK (PS5 Adaptive Triggers, Switch Pro HD Rumble, Xbox Impulse Triggers, WebHID diagnostics & virtual handheld).
 
 ### Editors
 - [Tiled Map Editor](https://github.com/bjorn/tiled) - A flexible level editor.
