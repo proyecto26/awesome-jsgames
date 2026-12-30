@@ -107,6 +107,7 @@
 
 ### Educational
 - [Pixel Art Academy](https://github.com/Retronator/Pixel-Art-Academy) - An adventure game for learning to draw.
+- [RepoQuest](https://github.com/metraflaxtech-png/repoquest) - Turns a GitHub repository into a top-down pixel-art world where players explore files, follow imports and answer questions about the code.
 
 ### Platform
 - [Bash Fighter](https://github.com/Bash-Entertainment/bash-fighter) - Open source (AGPL-3.0) 20-player free-for-all platform fighter that runs in the browser, no download or account required.
